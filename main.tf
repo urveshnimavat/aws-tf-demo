@@ -4,7 +4,7 @@ provider "aws" {
 
 module "my_bucket" {
   source            = "./modules/s3_bucket"
-  bucket_name       = "urveshnimavat7-unique-bucket-name-123"
+  bucket_name       = "urveshnimavat7-unique-bucket-name-1234"
   acl               = "private"
   versioning_enabled = true
   tags = {
